@@ -1,0 +1,20 @@
+{
+  "name": "clouddeploy-backend",
+  "version": "0.1.0",
+  "description": "CloudDeploy control-plane backend",
+  "type": "module",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "db:init": "node src/db/init.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dockerode": "^5.0.0",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "pg": "^8.13.1",
+    "tar-fs": "^3.1.2"
+  }
+}
